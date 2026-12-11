@@ -132,3 +132,17 @@ The project uses this dataset to explore environmental data, identify pollution 
 Data period: July 2023 – July 2024
 Observations: 5,832
 Monitoring stations: 17
+
+## 7. Project Visualizations
+
+### PM2.5 Average by Monitoring Station
+![PM2.5 by Station](images/pm25_by_station.png)
+
+### Monthly PM2.5 Trend
+![Monthly PM2.5 Trend](images/monthly_pm25_trend.png)
+
+### PM2.5 by Day of the Week
+![PM2.5 by Weekday](images/pm25_by_weekday.png)
+
+### PM2.5 Prediction Model
+![PM2.5 Prediction Model](images/pm25_prediction_model.png)
